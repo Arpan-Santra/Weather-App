@@ -35,7 +35,7 @@ document.querySelector('button').addEventListener('click', () => {
     promise
     .then(response => response.json())
       .then(data => {
-      // temperature
+    //   temperature
       document.getElementById('temp').innerHTML = `${data.current.temp_c} °C`;
 
       // city
