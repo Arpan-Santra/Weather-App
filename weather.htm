@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="w.css">
+</head>
+<body>
+
+  <div class="weather-card">
+
+    <h1 class="title">🌤 Weather App</h1>
+
+    <!-- Search -->
+    <input 
+      type="text" 
+      class="search" 
+      placeholder="Enter city name"
+      id="location">
+
+    <!-- Weather Info -->
+    <div class="weather-info">
+      <h2 id="city">Kolkata</h2>
+      <p id="temp">32°C</p>
+      <p id="condition">Sunny</p>
+      <img src="https://www.bing.com/th/id/OIP.xZWt14pXiRGWv2wlxxYBSAHaHD?w=218&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="" id="img">
+    </div>
+
+    <!-- Extra Info -->
+    <div class="details">
+      <div class="box">
+        <p class="label">Humidity</p>
+        <p id="hum">60%</p>
+      </div>
+      <div class="box">
+        <p class="label">Wind</p>
+        <p id="wind">12 km/h</p>
+      </div>
+      
+    </div>
+      <button>Get weather</button>
+  </div>
+
+</body>
+<script src="weather.js"></script>
+</html>
